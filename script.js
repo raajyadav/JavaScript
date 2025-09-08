@@ -1211,3 +1211,4 @@ const addText = document.createTextNode("Chai with code")
 div.appendChild(addText)
 
 document.body.appendChild(div)
+console.log("Hello");
